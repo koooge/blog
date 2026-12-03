@@ -36,6 +36,7 @@ enableRobotsTXT = true
         { service = "linkedin", id = "takuma-koge-888936146" },
         { service = "bluesky", id = "koooge.bsky.social" },
         { service = "slideshare", id = "koooge" },
+        { service = "lastfm", id = "koooge" },
     ]
 
 [params]
